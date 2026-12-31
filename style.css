@@ -91,3 +91,37 @@ p {
     font-size: 15px;
     font-weight: bold;
 }
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    #home {
+        padding: 70px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .profile-card {
+        padding: 22px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+}
