@@ -1,2 +1,2 @@
-# my-first-website-
-A beginner personal website built with HTML and CSS. 
+# my-first-website
+My first personal website using HTML and CSS. 
