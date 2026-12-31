@@ -53,4 +53,26 @@ p {
     color: #555;
 }
 
+.profile-card {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.profile-card h2 {
+    color: #222;
+}
+
+.profile-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.profile-card p {
+    margin-bottom: 12px;
+}
+
 
