@@ -124,4 +124,17 @@ p {
         padding: 45px 15px;
     }
 
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    color: #dddddd;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
 }
